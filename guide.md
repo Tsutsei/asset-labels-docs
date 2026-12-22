@@ -26,7 +26,7 @@ Object types are shown in their hierarchy with the number of objects; group (abs
 - **Code size** – small, normal or large.
 - **Text size** – small, normal, large or extra large, for labels that must be read from a distance.
 - **Footer** – a short text at the bottom of every label, for example "Property of ACME · IT help: ext. 1234".
-- **Logo** – a PNG or JPG (up to 150 kB), printed at the top right. Saved with the template.
+- **Logo** – a PNG or JPG (up to 5 MB; made smaller for the labels automatically), printed at the top right. Saved with the template.
 
 The **preview** shows the first selected object as it will print.
 
