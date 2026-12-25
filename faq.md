@@ -36,3 +36,6 @@ Yes – **Download CSV** gives the code content and the texts of every label, re
 
 **What happens to templates when I uninstall?**
 They are deleted with the app's data.
+
+**What happens when the licence ends?**
+You can still print and export labels, also with your saved templates. Saving, changing and deleting templates is off until the licence is renewed.
